@@ -2,7 +2,7 @@
 title: UPDRAFT – Privacy Policy
 ---
 
-**Last updated:** 26 November 2026
+**Last updated:** 1 December 2026
 
 UPDRAFT ("the game") is made by an independent developer ("we"). This policy explains what information the game
 handles and who it is shared with.
@@ -40,6 +40,11 @@ game only receives a confirmation so it can unlock what you bought.
 The game has no accounts, no sign-in, no chat and no social features. We do not sell personal information, and the
 game itself does not collect personal information beyond what the ad provider described above handles.
 
+## In-app purchases
+
+Purchases are made through Apple's App Store (or Google Play). Payment details go to them, never to us; the
+game only receives a confirmation of what was bought, kept on your device so it can be restored.
+
 ## Children
 
 UPDRAFT is not directed at children under 13, and we do not knowingly collect personal information from them.
@@ -56,4 +61,4 @@ We will update this page if the game starts handling information differently, an
 
 ## Contact
 
-Questions about this policy: open an issue at <https://github.com/bbenediktssen/updraft-privacy/issues>.
+Questions about this policy: write to **bennibje@gmail.com**, or open an issue at <https://github.com/bbenediktssen/updraft-privacy/issues>.
