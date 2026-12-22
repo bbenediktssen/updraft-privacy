@@ -2,7 +2,7 @@
 title: UPDRAFT – Privacy Policy
 ---
 
-**Last updated:** 19 December 2026
+**Last updated:** 22 December 2026
 
 UPDRAFT ("the game") is made by an independent developer ("we"). This policy explains what information the game
 handles and who it is shared with.
@@ -28,7 +28,21 @@ settings, and how you interact with the videos.
 * Unity's privacy policy: <https://unity.com/legal/game-player-and-app-user-privacy-policy>. Unity also lets you
   see or delete the data it holds about you through that page.
 
-If you buy **No ads**, no videos are shown and no ad data is collected for them.
+If you buy **No ads**, no videos are shown.
+
+## Ads between flights (Google AdMob)
+
+Now and then an ad is shown before a new flight starts. From version 1.1.0 these ads are provided by **Google AdMob**
+(in earlier versions by Unity Ads). To show and measure them, Google may collect information such as your device's
+advertising identifier, IP address (which gives an approximate location), device type and settings, diagnostics, and
+how you interact with the ads.
+
+* **Your choice.** In the European Economic Area, the UK and Switzerland the game asks for your consent first, and you
+  can change the answer any time in **Settings → Ad privacy choices**. Everywhere, **Settings → Personalised ads**
+  turns personalised ads off, and on iPhone and iPad the iOS tracking permission is respected.
+* New players see none of these ads during their first flights, and buying **No ads** removes them.
+* How Google uses this data: <https://policies.google.com/technologies/partner-sites>. Google's privacy policy:
+  <https://policies.google.com/privacy>.
 
 ## Anonymous play stats (Unity Analytics)
 
@@ -49,19 +63,16 @@ shown as Game Center achievements. This is handled by Apple under your Game Cent
 
 ## In-app purchases
 
-Purchases are handled entirely by Apple (App Store) or Google (Google Play). We never see your payment details; the
-game only receives a confirmation so it can unlock what you bought.
+Purchases are made through Apple's App Store or Google Play. Payment details go to them, never to us; the game only
+receives a confirmation of what was bought, kept on your device so it can be restored. The purchase tool built into the
+game (Unity In-App Purchasing) may send Unity technical information about a purchase, such as the product and the
+device, to keep purchases working.
 
 ## What we do not do
 
 The game has no accounts, no sign-in, no chat and no social features. We do not sell personal information, and the
-game itself does not collect personal information beyond what Unity Ads and Unity Analytics, described above,
-handle.
-
-## In-app purchases
-
-Purchases are made through Apple's App Store (or Google Play). Payment details go to them, never to us; the
-game only receives a confirmation of what was bought, kept on your device so it can be restored.
+game itself does not collect personal information beyond what Unity Ads, Google AdMob, Unity Analytics and
+Unity In-App Purchasing, described above, handle.
 
 ## Children
 
@@ -71,7 +82,7 @@ UPDRAFT is not directed at children under 13, and we do not knowingly collect pe
 
 If you live in the EEA, the UK or another region with data protection laws, you can ask for access to, correction
 of or deletion of personal data. Because we do not hold personal data ourselves, requests about ad data are best sent
-to Unity through the link above; you can also contact us and we will help.
+to Unity or Google through the links above; you can also contact us and we will help.
 
 ## Changes
 

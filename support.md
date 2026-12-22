@@ -19,5 +19,6 @@ or Google account come back. Coin packs that were already spent cannot be restor
 **The game is too hard.** Every flight earns coins: spend them in the **Workshop** on a bigger battery and more lift,
 then try again. After a few short flights in a row the game gives you a helping hand with extra energy cells.
 
-**Ads.** Videos are only shown when you choose to watch one (for double coins or a second chance). You can turn off
-personalised ads in **Settings**. See the [privacy policy](./) for details.
+**Ads.** Reward videos are only shown when you choose to watch one (for double coins or a second chance). After your
+first flights the game also shows an ad now and then before a new flight. Buying **No ads** in the Shop removes them.
+You can turn off personalised ads in **Settings**. See the [privacy policy](./) for details.
