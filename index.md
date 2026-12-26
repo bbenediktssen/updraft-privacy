@@ -2,7 +2,7 @@
 title: UPDRAFT – Privacy Policy
 ---
 
-**Last updated:** 22 December 2026
+**Last updated:** 26 December 2026
 
 UPDRAFT ("the game") is made by an independent developer ("we"). This policy explains what information the game
 handles and who it is shared with.
@@ -61,6 +61,17 @@ it is not used to track you across other apps or websites.
 If you are signed in to Game Center, your best height goes to the "Best height" leaderboard and docks you reach are
 shown as Game Center achievements. This is handled by Apple under your Game Center settings.
 
+## Google Play Games (Android)
+
+On Android the game uses **Google Play Games** for its ranking and achievements. If you are signed in to it, your best
+height goes to the "Best height" ranking and the docks you reach are shown as achievements, together with your Play Games
+name and picture. Who can see them follows your Play Games profile settings. Google also collects basic analytics and
+diagnostics to keep the service working. We do not receive your e-mail address or your password.
+
+* **Your choice.** You can play the whole game without signing in. You can delete your Play Games data for this game, or
+  your whole Play Games profile, in your Play Games profile settings.
+* Google's privacy policy: <https://policies.google.com/privacy>.
+
 ## In-app purchases
 
 Purchases are made through Apple's App Store or Google Play. Payment details go to them, never to us; the game only
@@ -70,9 +81,10 @@ device, to keep purchases working.
 
 ## What we do not do
 
-The game has no accounts, no sign-in, no chat and no social features. We do not sell personal information, and the
-game itself does not collect personal information beyond what Unity Ads, Google AdMob, Unity Analytics and
-Unity In-App Purchasing, described above, handle.
+The game has no accounts of its own and no chat; signing in to Game Center or Google Play Games is optional and handled
+by Apple or Google. We do not sell personal information, and the game itself does not collect personal information beyond
+what Unity Ads, Google AdMob, Unity Analytics, Unity In-App Purchasing, Game Center and Google Play Games, described
+above, handle.
 
 ## Children
 
